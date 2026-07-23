@@ -40,6 +40,8 @@ pnpm build:webpack && pnpm start
 
 ## 왜 이런 차이가 나는가 (요지)
 
+> 아래 설명이 실제 빌드 결과물에서 나온 것임을 검증할 수 있게, 관련 산출물 원본을 [`evidence/`](./evidence)에 스냅샷으로 담아뒀습니다.
+
 두 번들러 모두 A의 **코드는 클라이언트 청크까지 배달**합니다. 갈리는 건 "누가 그 코드를 호출해주느냐"입니다.
 
 - **webpack** — `layout`의 클라이언트 엔트리 청크(`.next/static/chunks/app/layout-*.js`) 안에 번들러가 **합성 엔트리 모듈**을 만들어 넣고, 거기서 layout이 수집한 `'use client'` 모듈들(A 포함)을 `Promise.resolve().then(require)`로 직접 호출합니다. 청크가 로드되면 이 엔트리가 즉시 실행되면서 A도 실행됩니다. (RSC payload에는 A 참조가 없습니다 — 실행은 번들러 엔트리가 시키는 것)

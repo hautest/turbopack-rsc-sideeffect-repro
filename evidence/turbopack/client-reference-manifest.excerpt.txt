@@ -1,0 +1,4 @@
+"[project]/src/app/a-marker.client.ts <module evaluation>":{"id":64824,"name":"*","chunks":["/_next/static/chunks/0lbos16clmhja.js","/_next/static/chunks/2vgryuzqbtpbi.js"],"async":false}
+"[project]/src/app/a-marker.client.ts":{"id":64824,"name":"*","chunks":["/_next/static/chunks/0lbos16clmhja.js","/_next/static/chunks/2vgryuzqbtpbi.js"],"async":false}
+"[project]/src/app/client-widget.tsx <module evaluation>":{"id":42672,"name":"*","chunks":["/_next/static/chunks/0lbos16clmhja.js","/_next/static/chunks/2vgryuzqbtpbi.js"],"async":false}
+"[project]/src/app/client-widget.tsx":{"id":42672,"name":"*","chunks":["/_next/static/chunks/0lbos16clmhja.js","/_next/static/chunks/2vgryuzqbtpbi.js"],"async":false}
